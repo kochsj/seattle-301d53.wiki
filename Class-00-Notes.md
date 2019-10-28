@@ -18,4 +18,17 @@ live-server (in command line)
 command-option-J
 --- opens the dev tools in chrome
 
+# Lab D
+Created data-and-algorithms repo. added linter, gitignore, npm, and folder for code-challenges/
+Initialized the repo from the terminal
+
+# Lab A
+Learned about differences in var/let/const. Practiced on a bus-mall app. Got to see scoping in person when const was used and when let was used to define a variable. 
+
+# Lab B
+Learned about creating and using arrow functions. Focused on scope. Arrow functions are generally not a way to make a constructor. .this scopes outside the function to the next closest object ancestor. Never the ARROW function in which this. is called.
+
+# Lab C
+Learned about organizing the css files. HTML runs the linked css files in the order they are entered linked into the html file. Inside the css files the properties are determined top to bottom, what ever the last property shift was, that is the result on the screen. 
+
 
