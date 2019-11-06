@@ -8,7 +8,8 @@ Inside that script tag contains a literal “template” of what you would like 
 
 Like:
 
-```    <script id="entry-template" type="text/x-handlebars-template">
+```    
+       <script id="entry-template" type="text/x-handlebars-template">
           <div class={{class}}>
               <h2>{{title}}</h2>
               <img src={{img}}>
