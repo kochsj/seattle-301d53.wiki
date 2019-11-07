@@ -8,3 +8,5 @@ Relational Database
 --fixed number of columns (keys)
 --any number of rows (values)
 
+SQL Commands:
+
