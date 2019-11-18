@@ -9,7 +9,7 @@ Relational Database
 --any number of rows (values)
 
 SQL Commands:
-INSERT - a create command (adds something)
+INSERT - a create command (adds something) \n
 SELECT - a read command (gets something)
 SET - an update command (updates something)
 DELETE - delete command (deletes something)
